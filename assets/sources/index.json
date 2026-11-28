@@ -1,3 +1,7 @@
+{
+  "name": "HentaiPark 官方源",
+  "apiVersion": 2,
+  "sources": [
     {
       "key": "cool18",
       "name": "禁忌书屋",
